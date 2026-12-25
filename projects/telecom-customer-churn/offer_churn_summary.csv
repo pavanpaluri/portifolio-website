@@ -1,0 +1,8 @@
+offer,customer_count,churned_count,churn_rate_pct
+None,3877,1051,27.11
+Offer A,520,35,6.73
+Offer B,824,101,12.26
+Offer C,415,95,22.89
+Offer D,602,161,26.74
+Offer E,805,426,52.92
+Total,7043,1869,26.54
