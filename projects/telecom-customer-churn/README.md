@@ -38,6 +38,8 @@ Churn rate is calculated as churned customers divided by all customer records. J
 | Offer E | 805 | 426 | 52.92% |
 | **Total** | **7,043** | **1,869** | **26.54%** |
 
+![Churn rate by offer, including the overall 26.54% benchmark](offer_churn_chart.svg)
+
 Offer E had the highest observed churn rate (52.92%). Offer A had the lowest (6.73%). These are descriptive comparisons, not evidence that the promotional offers caused churn.
 
 ### Contract type
@@ -47,6 +49,8 @@ Offer E had the highest observed churn rate (52.92%). Offer A had the lowest (6.
 | Month-to-month | 1,655 | 88.55% |
 | One year | 166 | 8.88% |
 | Two years | 48 | 2.57% |
+
+![Share of churned customers by contract type](contract_churn_chart.svg)
 
 Month-to-month customers accounted for the largest share of churned customers. These values are churn counts and shares of churned records; they are not contract-specific churn rates.
 
@@ -67,7 +71,7 @@ Month-to-month customers accounted for the largest share of churned customers. T
 - [Churn by offer (CSV)](offer_churn_summary.csv)
 - [Churn by contract (CSV)](contract_churn_summary.csv)
 
-These files contain only aggregate results transcribed from the recorded analysis.
+These files contain only aggregate results transcribed from the recorded analysis. The charts above were prepared from those aggregate tables for the portfolio; they are not screenshots from the original course workbook.
 
 ## Scope and reproducibility
 
